@@ -1,0 +1,32 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Checkpoints, binary datasets & large artifacts
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.tar.gz
+*.zip
+colab_data/
+colab_runs/
+colab_results/
+tt1_data/
+tt1_runs/
+runs/
+
+# Notebooks & editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+*.log
+wandb/
